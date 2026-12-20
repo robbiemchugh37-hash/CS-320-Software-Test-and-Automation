@@ -1,6 +1,8 @@
-# CS-320-Software-Test-and-Automation
+CS-320-Software-Test-and-Automation
 SNHU Computer Science Portfolio
 Name: Robbie McHugh
+
+
 
 1. Overview of Course:
 This course focused on applying software testing, automated unit testing using Java and quality practices across the software development lifecycle.
