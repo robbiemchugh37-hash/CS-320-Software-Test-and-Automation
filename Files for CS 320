@@ -202,9 +202,58 @@ Bias could be an issue if I were testing the code myself as a developer. I would
 
  
 
+Summary: 
+The purpose of Project 2 is to demonstrate my understanding with J-Unit Tests and testing out the Contact, Task, and Appointment services while using either Java or Visual Studio code. Each of the services requires creating, updating, and deleting information to ensure that they meet the requirements. I used the J-Unit testing to test the test coverage to make sure it passes and that the services can function correctly. The tests will help identify any bottlenecks or errors that the software produces and needs to be fixed to pass and meet the requirements. I knew that my J-Unit tests were effective because I saw no errors and none of the services weren’t null, and the characters had to be a certain amount to pass the test. 
+
+I knew that my code was technically sound by going over the rubric for the project and assignments and checking if there’s no errors and the test coverage like for the AppointmentService Test I’ve incorporated “void Test Exceptions AppointmentService = newAppointmentService which passed the test. I know that the code was efficient by incorporating my professors' feedback and that helped me do way better on my first attempt on the J-Unit Testing.  
+
+Also, when I did the 5-1 Appointment assignment, that’s what I did well on and added that class onto my Project 1 with in line comments so that I could understand what the program was doing and describing. Meeting all of the requirements ensured that my test was going to pass and be more organized.  
+
+ When I made a new java project and typed in J-Unit testing that helped me make sure that it was going to get tested properly. 
+
+Reflection: 
+
+The software techniques that I have applied were unit testing, integration testing, and regression tests. Verifying databases, APIs and catching any errors that occur and even any configuration problems that could happen in the code while testing it. Some practical implications were testing the speed of the code when I clicked to run, and seeing what that generates after the computer reads the code and gives me any feedback back. Even when my test failed and I fixed the issues, it was able to use good functionality and protect the reliability of the software. I used valid inputs and outputs to ensure that the program can handle the implications. 
+
+Mindset: 
+
+I would say that my mindset was positive and driven, but at times I did get frustrated because my software test has some errors in it, but the test coverage passed the test with my AppointmentService files. Although my Contact and Task files did not do too great the first time. I started to redeem myself with doing much better the second time because I got some helpful reminders and support from my professor.  
+
+I employed caution by acting as a software tester when dealing with the proper user inputs which causes crashes. There were some requirements that I had to follow with my project for the Contact, Task and Appointment classes which ensure that the phone number does not have any dashes in it and is not being null.  
+
+I would say validation with all of this really helped me develop my testing skills and even watching the announcements section video made it easier for me to see what was expected on the rubric and being able to test all of the code to be efficient. I thought it was realy important to understand the complexity and relationships because having just one error would cost the whole program to fail. An example could be when I was implementing and creating the Contact, Task, and Appointment services all did predict how it can manage it the right way. 
+
+Doing the J-Unit testing helped me identify the problems and verify that each service was all set. If the service allowed the improper ID, wrong date, or information that is missing, it's what causes the program to not pass the test. Being able to understand the different classes and what needs to be addressed will help me improve my skills. For example, when I clicked on the green play button near Test and AfterAll it tested the program to see what needed to be fixed and how the code can be reliable and meet all the requirements. 
+
+For me, I would say limiting bias for my code was focusing on what the requirements were and testing each class carefully instead of assuming that the code had no errors but had some. For example, when I tested out the Contact class and the phone number it did not work because the dashes had to be gone in between the number to compile correctly.  
+
+Bias could be an issue if I were testing the code myself as a developer. I would think that it is correct, but it is not a guarantee. An example could when I tested valid inputs and invalid inputs or any duplications with the addresses, IDs, or descriptions that would exceed the character limit. It is important to not cut corners and be disciplined when it comes to software testing because in the real-world in the tech industry it’s crucial to take your time and ensure that each requirement has been met. Skipping any of the steps as a developer can be caused to not be noticed and affect the quality of the software that is being produced. For example, if a contact is being deleted, if they don’t test it then the system might remain in it even though they should be removed.     
+
+ 
+
 References: 
 
 Codecademy Team. (n.d.). What is JUnit testing and how to use it. Codecademy. https://www.codecademy.com/article/what-is-junit-testing   
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+    
 
  
 
